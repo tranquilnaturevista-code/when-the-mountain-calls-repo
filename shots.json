@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-encounter.jpg", "query": "?shot=cover&seed=STONEWIND-1" },
+  { "name": "2-map-quest-clue.jpg", "query": "?shot=map&seed=STONEWIND-1" },
+  { "name": "3-changed-pass-backtrack.jpg", "query": "?shot=changed&seed=STONEWIND-1" },
+  { "name": "4-run-end-outcome.jpg", "query": "?shot=end&seed=STONEWIND-1" }
+]
